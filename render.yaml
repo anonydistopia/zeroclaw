@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: zeroclaw
+    env: docker
+    image: ghcr.io/zeroclaw-labs/zeroclaw:latest
+    plan: free
+    port: 42617  # ZeroClaw gateway default (updated in recent versions)
